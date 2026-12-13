@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bugtestingmod",
+  "version": "${version}",
+  "name": "Bug Testing Mod",
+  "description": "Finds bugs on multiplayer servers, tests every command variant, adds nuke cheats, fly, speed, noclip, and Meteor-style hacks.",
+  "authors": ["BugTester"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bugtestingmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["com.bugtest.BugTestingMod"],
+    "server": ["com.bugtest.BugTestingMod"]
+  },
+  "mixins": ["bugtestingmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

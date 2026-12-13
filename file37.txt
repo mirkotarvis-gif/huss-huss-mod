@@ -1,0 +1,27 @@
+src/main/java/com/bugtest/
+├── BugTestingMod.java          (main entrypoint)
+├── bugtest/
+│   └── BugTester.java          (auto-test engine)
+├── cheats/
+│   ├── FlyHack.java
+│   ├── SpeedHack.java
+│   ├── NoClipHack.java
+│   └── MeteorStyle.java
+├── commands/
+│   └── CommandTester.java      (tests every command variant)
+├── gui/
+│   ├── GuiScreen.java          (main GUI, press ] to open)
+│   ├── NukeTab.java
+│   ├── CheatsTab.java
+│   └── CommandsTab.java
+├── mixin/
+│   ├── ClientPlayerEntityMixin.java
+│   └── ClientPlayNetworkHandlerMixin.java
+└── nuke/
+    ├── NukeEffects.java
+    └── WorldManipulator.java
+
+src/main/resources/
+├── fabric.mod.json
+├── bugtestingmod.mixins.json
+└── assets/bugtestingmod/lang/en_us.json

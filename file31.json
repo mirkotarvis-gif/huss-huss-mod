@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "bugtestingmod",
+  "version": "1.0.0",
+  "name": "Bug Testing Mod",
+  "description": "Finds bugs on multiplayer servers, tests every command variant, nukes worlds, and adds Meteor-style cheats. Press ] to open the GUI.",
+  "author": "BugMod Dev",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bugtest.BugTestingMod"
+    ]
+  },
+  "mixins": [
+    "bugtestingmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,29 @@
+bugtestingmod/
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+└── src/main/
+    ├── resources/
+    │   ├── fabric.mod.json
+    │   └── assets/bugtestingmod/icon.png
+    └── java/com/bugtest/
+        ├── BugTestingMod.java
+        ├── BugTester.java
+        ├── CommandVariants.java
+        ├── keybinds/
+        │   └── ModKeyBindings.java
+        ├── gui/
+        │   ├── GuiScreen.java
+        │   ├── NukeTab.java
+        │   ├── CheatsTab.java
+        │   └── BugReportTab.java
+        ├── nuke/
+        │   ├── NukeEffects.java
+        │   └── WorldManipulator.java
+        ├── cheats/
+        │   ├── FlyHack.java
+        │   ├── SpeedHack.java
+        │   ├── NoClipHack.java
+        │   └── MeteorStyle.java
+        └── mixin/
+            └── PlayerEntityMixin.java
